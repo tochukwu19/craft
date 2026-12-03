@@ -65,7 +65,11 @@ Which tool to reach for when is in the working agreement, so it applies in every
 An item goes into a skill only if all four hold:
 
 1. **It cost us something:** it burned us more than once, or badly once.
-2. **The default gets it wrong:** if Claude already does it right, writing it down adds nothing.
+2. **Claude gets it wrong without being told:** if a plain session (Claude Code with no skill
+   loaded) already does it right, writing it down adds nothing. "One animation owner per element"
+   passes: left alone, Claude adds a second tween or patches the clash with `overwrite: "auto"`.
+   "Reproduce the bug before fixing it" fails: a plain session already does that, which is why the
+   debugging skill was cut.
 3. **It holds beyond one client:** no site IDs, no one-off facts.
 4. **You can tell whether it was followed:** "be careful" doesn't count; "each element has one
    animation owner" does.
