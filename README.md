@@ -22,6 +22,9 @@ They follow the order work happens: sanity-check → build (wf-port, motion) →
 
 What each one believes, and what using it looks like: [docs/skills.md](docs/skills.md).
 
+Setup by role, walkthroughs and how to propose a lesson: the
+[playbook on Notion](https://www.notion.so/42b222e3feff8139a5b3c5248a73c019).
+
 ## Install
 
 In Claude Code:
