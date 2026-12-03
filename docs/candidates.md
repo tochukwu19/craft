@@ -15,7 +15,7 @@ clears the bar.
 ## Parked
 - **A debugging specialist** (`investigate`): built and removed. Its steps (confirm what's running,
   reproduce, prove the cause, fix at the source, test every path) are things Claude already does. A
-  debugger comes back only if it's built from cases where the default actually went wrong.
+  debugger comes back only if it's built from cases where a plain session actually went wrong.
   gstack reached the same conclusion independently: it cut its own `/investigate` after a test on 18
   real bugs showed no meaningful gain (+2.8 points, within noise) at about 43% more cost per fix
   ([gstack docs](https://github.com/garrytan/gstack/blob/main/docs/skills.md#investigate-cut)).
