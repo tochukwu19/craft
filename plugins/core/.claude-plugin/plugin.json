@@ -1,0 +1,8 @@
+{
+  "name": "core",
+  "description": "Specialists that hold on any project: /sanity-check, /motion.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tochukwu"
+  }
+}

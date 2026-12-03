@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "craft",
+  "description": "The team's battle-tested skills: specialists you call for one job each, carrying the calls we've learned the hard way.",
+  "owner": {
+    "name": "Tochukwu"
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "description": "Specialists that hold on any project: /sanity-check before building and /motion for GSAP work.",
+      "source": "./plugins/core",
+      "category": "development"
+    },
+    {
+      "name": "webflow",
+      "description": "/wf-port takes a Figma design to a local build, then ports it to native Webflow: Designer first, embed CSS only where the Designer can't reach.",
+      "source": "./plugins/webflow",
+      "category": "development"
+    },
+    {
+      "name": "pm",
+      "description": "/pm-brief turns finished or ongoing work into a short, plain-language brief a PM or client can act on.",
+      "source": "./plugins/pm",
+      "category": "productivity"
+    }
+  ]
+}

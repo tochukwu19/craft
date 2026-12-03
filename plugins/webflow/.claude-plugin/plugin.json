@@ -1,0 +1,8 @@
+{
+  "name": "webflow",
+  "description": "/wf-port: Figma design to a local build to native Webflow, the way we build Webflow sites.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tochukwu"
+  }
+}

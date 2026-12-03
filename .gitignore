@@ -1,0 +1,4 @@
+.DS_Store
+# raw discovery notes name clients and projects; keep them local
+discovery/
+*-workspace/
